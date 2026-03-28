@@ -1,0 +1,13 @@
+# Environments
+venv/
+
+# Python Cache
+__pycache__/
+*.pyc
+
+# OS Files
+.DS_Store
+
+# User Reports (Keep sensitive data local!)
+reports/
+*.xml
